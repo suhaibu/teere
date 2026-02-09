@@ -1,0 +1,7 @@
+{
+  "name": "Manarat Al-Mouridiyya - مـنـارة الـمـريـديـة",
+  "description": "منصة موحدة للتراث المريدي والبحث العلمي الذكي، تجمع بين المكتبة الرقمية وأدوات التحليل المتقدمة",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
